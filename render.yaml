@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: sociallinks-api
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGO_URI
+        value: mongodb+srv://shshobii_db_user:uptwzHj7sWpeJQYr@cluster0.fkwxyxz.mongodb.net/socialnet?retryWrites=true&w=majority&appName=Cluster0
+      - key: JWT_SECRET
+        value: socialnet_super_secret_jwt_key_2026_change_in_production
+      - key: ADMIN_EMAIL
+        value: admin@socialnet.com
+      - key: ADMIN_PASSWORD
+        value: AdminSecurePassword123!
+      - key: RATE_LIMIT_MAX_SUBMISSIONS
+        value: 3
